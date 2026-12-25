@@ -57,5 +57,3 @@ g++ -std=c++20 -I. tests/test1.cpp libfs_client.o -lboost_thread -o test1
 ## Author
 Mitul Goel | [GitHub](https://github.com/Mitulol) | [LinkedIn](https://www.linkedin.com/in/mitul-goel)  
 B.S.E. Computer Science, University of Michigan
-
-Private repository: please do not redistribute.
